@@ -78,6 +78,9 @@ taskForm.addEventListener('submit', (event) => {
     addTask(taskInput.value);
     taskInput.value = '';
     taskInput.focus();
+
+    
 });
 
 renderTasks();
+
